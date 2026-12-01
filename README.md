@@ -1,73 +1,62 @@
 # Hi, I'm Yash Gangate 👋
 
-Full-stack web developer and MCA student based in India.
+Aspiring **Data Analyst** and MCA student based in India.
 
-I am currently pursuing my **Master of Computer Applications (MCA)** and building my skills in modern web development. My primary focus is on **JavaScript, React, Node.js, and responsive web applications**, with an interest in creating practical applications that solve real-world problems.
+I turn raw data into clear insights and dashboards that support better decisions. I work with **Python, SQL, and Excel** for analysis, and use **Power BI, Streamlit, and Plotly** to present findings in a clear, interactive way.
 
-I enjoy turning ideas into functional applications—from designing user interfaces and developing frontend components to building backend APIs, connecting databases, and deploying projects. I believe in writing clean, understandable code and continuously improving my development skills through projects and hands-on learning.
+## What I Do
 
-## What I Build
+* Clean, transform, and analyze datasets using **Python (Pandas, NumPy)**.
+* Query and manage data using **SQL and MySQL**.
+* Perform exploratory data analysis (EDA) to uncover patterns and trends.
+* Build visualizations with **Matplotlib, Seaborn, and Plotly**.
+* Create interactive dashboards with **Streamlit** and **Power BI**.
+* Use **Excel** for quick analysis, pivot tables, and reporting.
 
-* Responsive web applications using **React, JavaScript, HTML, CSS, and Tailwind CSS**.
-* Interactive frontend interfaces with reusable React components and modern UI practices.
-* Backend applications and REST APIs using **Node.js and Express.js**.
-* Database-driven applications using **MongoDB and SQL**.
-* Full-stack projects combining frontend, backend, APIs, and database integration.
-* Project workflows using **Git, GitHub, Vite, npm, and modern development tools**.
+## Skills & Tools
 
-## Selected Work
+**Languages:** Python, SQL
 
-### SkillSwap — Skill Sharing Platform
+**Data Analysis:** Pandas, NumPy, Data Cleaning, Data Wrangling, Exploratory Data Analysis (EDA)
 
-A full-stack web application designed to connect users who want to **learn and share skills**. The project uses a modern frontend and backend architecture with API integration and database connectivity.
+**Data Visualization:** Matplotlib, Seaborn, Plotly, Power BI, Excel
 
-**Tech:** React, JavaScript, Node.js, Express.js, MongoDB, Git, GitHub
+**Dashboards & Apps:** Streamlit
 
-### Jewellery Shop Management System
+**Databases:** SQL, MySQL
 
-A management application designed to help organize jewellery shop operations, customer information, products, and sales-related data.
+**Tools:** Git, GitHub, Jupyter Notebook, VS Code
 
-**Tech:** Web Development, JavaScript, Database
+## Selected Projects
 
-### Personal Portfolio
+### 🏏 [IPL Data Analysis](https://github.com/yashgangate-1035/ipl-data-analysis)
+An end-to-end analysis of IPL cricket data using **Python and SQL**, with an interactive **Streamlit dashboard** and AI-powered insights. It covers data cleaning, exploratory analysis in Jupyter notebooks, and visual storytelling to uncover trends in teams, players, and matches.
 
-My personal developer portfolio showcasing my **skills, projects, education, and development journey**.
+**Tech:** Python, Pandas, SQL, Streamlit, Jupyter Notebook
 
-**Tech:** React, Vite, JavaScript, CSS
+### 🌳 [Deforestation Detector](https://github.com/yashgangate-1035/deforestation-detector)
+A project that analyzes and detects deforestation patterns to highlight environmental change over time. *(Edit this line to describe your dataset, method, and key finding.)*
 
-## Tech Stack
+**Tech:** Python, Pandas, NumPy, Matplotlib, Plotly
 
-**Languages:** JavaScript, Python, Java, SQL, HTML5, CSS3
+## Other Projects
 
-**Frontend:** React, JavaScript, HTML5, CSS3, Tailwind CSS, Responsive Design, Vite
-
-**Backend:** Node.js, Express.js, REST APIs
-
-**Databases:** MongoDB, SQL, MySQL
-
-**Tools & Platforms:** Git, GitHub, VS Code, npm, Vite
-
-**Currently Exploring:** Full-Stack Development, React, Backend Development, APIs, Cloud Deployment, and Modern Web Technologies
+* [SkillSwap](https://github.com/yashgangate-1035): full-stack skill-sharing platform (React, Node.js, MongoDB)
+* [Personal Portfolio](https://portfolio-cloud-cdc9.vercel.app): developer portfolio built with React and Vite
 
 ## Currently Learning
 
-I am currently strengthening my knowledge of **React, JavaScript, Node.js, backend development, REST APIs, databases, and full-stack application development**.
+* Advanced SQL: joins, window functions, CTEs
+* Statistics for data analysis
+* Power BI dashboards and DAX
+* Building end-to-end projects, from raw data to insights
 
-I am also exploring better development practices such as clean code, reusable components, Git workflows, deployment, and building production-oriented applications.
+## How I Work
 
-## Engineering Principles
-
-I value:
-
-* Clean and readable code
-* Reusable components
-* Meaningful project structure
-* Simple and practical solutions
-* Proper Git and GitHub practices
-* Responsive and user-friendly interfaces
-* Continuous learning and improvement
-
-I prefer building projects that solve **real-world problems** rather than creating projects only for demonstration.
+* Start with the question, then the data
+* Clean, documented, reproducible analysis
+* Visuals that tell a clear story
+* Practical insights over complicated models
 
 ## Education
 
@@ -79,13 +68,7 @@ Expected Graduation: **2027**
 
 * LinkedIn: [linkedin.com/in/yash-gangate1035](https://www.linkedin.com/in/yash-gangate1035/)
 * GitHub: [github.com/yashgangate-1035](https://github.com/yashgangate-1035)
-* Portfolio: portfolio-cloud-cdc9.vercel.app
+* Portfolio: [portfolio-cloud-cdc9.vercel.app](https://portfolio-cloud-cdc9.vercel.app)
 * Email: yashgangate@gmail.com
 
-## A Little More About Me
-
-I enjoy the complete development journey—from understanding a problem and designing an interface to writing code, connecting databases, debugging issues, and deploying the final application.
-
-I am continuously working on improving my technical skills and building projects that help me become a stronger **full-stack web developer**.
-
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile! Open to data analyst internships and entry-level opportunities.
